@@ -1,7 +1,11 @@
 # homework
 UAL Creative Computing undergraduate coursework
 week1
+<img width="415" height="180" alt="image" src="https://github.com/user-attachments/assets/ab7928c8-542c-4667-a816-56d3b33adda9" />
+
 week2、
+<img width="830" height="624" alt="image" src="https://github.com/user-attachments/assets/a6f51a9f-59ec-4127-b401-a0beedc124b6" />
+
 week3
 https://editor.p5js.org/yitaozhang/sketches/mYxM6cNHh
 https://editor.p5js.org/yitaozhang/sketches/6QztF_2Ay
